@@ -33,7 +33,7 @@ The terminal behaves exactly like a real AS/400 system would, complete with prop
 
 **Workout Timers**
 
-The gym folder contains four self-contained workout timers for your home network, plus a simple menu page. No build step or external dependencies required. English interface.
+The gym folder contains four self-contained workout timers for your home network, plus a simple menu page. No build step or external dependencies required. English interface. Go into the 'gym' folder.
 
 Use it to get some exercise and get in great shape for your next vacation!
 
@@ -44,5 +44,7 @@ Use it to get some exercise and get in great shape for your next vacation!
 A minimal, single-file text chat that links two browsers directly. Messages and files travel peer to peer over an encrypted WebRTC connection. There is no backend, no account, and no server that relays or stores anything. Closing the tab ends the session.
 
 Built for short-lived exchanges of technical information between two people, such as findings, commands, snippets and small files.
+
+Go into the 'peer' folder
 
 
