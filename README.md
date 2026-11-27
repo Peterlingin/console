@@ -8,7 +8,9 @@ You can check out the full website for this project at:
 
 **The AS/400 5250 Terminal**
 
-A highly realistic AS/400 5250 terminal emulator that captures the authentic look and feel of IBM's classic green-screen interface. Here are the key features:
+A highly realistic AS/400 5250 terminal emulator that captures the authentic look and feel of IBM's classic green-screen interface. Go into the 'files' folder. 
+
+Here are the key features:
 
 Authentic Design Elements:
 - Classic green-on-black color scheme with scan lines effect
