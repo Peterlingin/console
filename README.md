@@ -45,6 +45,6 @@ A minimal, single-file text chat that links two browsers directly. Messages and 
 
 Built for short-lived exchanges of technical information between two people, such as findings, commands, snippets and small files.
 
-Go into the 'peer' folder
+Go into the 'peer' folder.
 
 
