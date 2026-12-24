@@ -26,8 +26,6 @@ Your best score is saved in your browser.
 
 There is no build step and no dependencies. Open `index.html` in a browser.
 
-To publish it with GitHub Pages, upload the files to a repository, go to **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/ (root)`.
-
 ## Files
 
 - `index.html`: page structure
