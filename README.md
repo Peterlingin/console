@@ -39,6 +39,14 @@ Use it to get some exercise and get in great shape for your next vacation!
 
 ---
 
+**Hacker Hunt**
+
+A small browser game: drop cars on hackers before they breach your data. The cows are always safe.
+
+There is no build step and no dependencies.
+
+---
+
 **Peer Channel**
 
 A minimal, single-file text chat that links two browsers directly. Messages and files travel peer to peer over an encrypted WebRTC connection. There is no backend, no account, and no server that relays or stores anything. Closing the tab ends the session.
