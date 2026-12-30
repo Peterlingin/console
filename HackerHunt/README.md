@@ -4,6 +4,12 @@ A small browser game: drop cars on hackers before they breach your data. The cow
 
 Inspired by [Road trip](https://screen.toys/roadtrip/), a screen toy by Gavin Shapiro.
 
+**[Play it here](https://peterlingin.github.io/console/HackerHunt/index.html)**
+
+## Install on Android
+
+Open the game in Chrome, tap the ⋮ menu, then choose **Install app** or **Add to Home screen**. After the first visit it also works offline.
+
 ## How to play
 
 Press **Start hunt**, then click, tap or hold on the field to drop cars. The space bar drops a car on a random hacker.
@@ -27,13 +33,14 @@ Your best score is saved in your browser.
 
 There is no build step and no dependencies. Open `index.html` in a browser.
 
-To publish it with GitHub Pages, upload the files to a repository, go to **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/ (root)`.
-
 ## Files
 
 - `index.html`: page structure
 - `style.css`: layout and colours
 - `game.js`: game logic, drawing and sound
+- `hacker_hunt_arcade_bounce.gif`: animated title
+- `manifest.webmanifest`, `icon-192.png`, `icon-512.png`: app name and icons for installation
+- `sw.js`: offline support
 
 ## License
 
